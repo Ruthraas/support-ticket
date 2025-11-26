@@ -1,0 +1,12 @@
+{
+  "name": "suport-ticket",
+  "version": "1.0.0",
+  "description": "um código, uma vida, uma mente, uma unica chance...",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Ruhtra",
+  "license": "ISC"
+}

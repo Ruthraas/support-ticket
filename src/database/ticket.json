@@ -1,0 +1,13 @@
+{
+  "tickets": [
+    {
+      "id": "c6eb5e21-0fb8-4c12-83ca-a7a7d2643940",
+      "equipament": "Cortador de grama",
+      "description": "TA EMPERRADO!!!",
+      "user_name": "Arthur",
+      "status": "open",
+      "created_at": "2025-11-26T13:45:54.306Z",
+      "update_at": "2025-11-26T13:45:54.306Z"
+    }
+  ]
+}
